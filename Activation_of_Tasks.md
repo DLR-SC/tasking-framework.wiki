@@ -2,7 +2,7 @@
 
 Each task holds an array of inputs, which establish the connection to incoming messages and manage the activation state of a task. 
 When a task becomes activated, it is queued as a pending task according to the scheduling policy and wakes up a free executor for the execution of pending tasks. If no executor is free, no signal is sent.
-Each input has to be configured before the system starts, otherwise the task will never become activated. It is recommended to configure the task in its constructor.
+Each input has to be configured before the system starts, otherwise the task will never become activated. It is recommended to configure the inputs in the task constructor.
 
 There are two calls to configure the inputs, one with a reference to a channel, one without. 
 For the second configuration call the connection to a channel has to be established outside of the task specialization.
