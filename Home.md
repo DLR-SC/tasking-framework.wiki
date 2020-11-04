@@ -18,7 +18,7 @@ The Event and PeriodScheduleTrigger classes provide timing functionalities in th
 More details how to use the Tasking Framework can be found in the following: 
 - [Minimal program](./Minimal_Program)
 - [Specialization of channels](./Specialization_of_Channels)
-- [Specialization of tasks](./Spezialization_of_Tasks)
+- [Specialization of tasks](./Specialization_of_Tasks)
 - [Activation of tasks](./Activation_of_Tasks)
 - [Identification of tasks and channels](./Identifikation_of_Tasks_and_Channels)
 - [Application of events](./Application_of_Events)
