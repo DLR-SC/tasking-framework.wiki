@@ -2,7 +2,7 @@
 
 A minimal program based on the Tasking Framework contains at least one channel, one task and one scheduler.
 Channels and tasks have to be specializations of the classes Channel and Task
-In the following example these specializations of a [channel](./Specialization_of_Channels) and [task](./Spezialization_of_Tasks) are included. 
+In the following example these specializations of a [channel](./Specialization_of_Channels) and [task](./Specialization_of_Tasks) are included. 
 The scheduler is set up by the scheduler provider class template with one executor thread and the scheduling policy FIFO.
 The policy of the scheduler must always match to the policy of the connected tasks. If not, unexpected behaviour is possible.
 
