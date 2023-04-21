@@ -10,9 +10,13 @@ There are also getter and setter functions.
 Getter is only a request of the identification as integer value.
 Conversion to a character array needs a buffer, e.g. a channel identification conversion is as follows:
 ```C++
-#include <taskUtils.h>
-
+#include "taskUtils.h"
 static const size_t bufferSize = 5u;
 char name[bufferSize];
 Tasking::convertChannelIdToString(channel.getChannelId(), name, bufferSize);
+```
+An alternative way will be the conversion of task or channel names with the ID converter class
+```C++
+#include "taskUtils.h"
+std::cout << "Channel name is " << Tasking::IdConverter(channel).name << std::endl;
 ```
