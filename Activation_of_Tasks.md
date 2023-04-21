@@ -47,15 +47,15 @@ inputs[0].configure(channel, 2);
 inputs[1].configure(event, 0, true);
 ```
 
-When a task will be executed, the application programmer can check the number of activations at an input with two methods:
+When a task will be executed, the application programmer can check the number of notifications at an input with two methods:
 ```C++
 inputs[0].isActivated()
 ```
 In the first form a true is delivered when on the connected channel enough push operations are called for the defined activation state.
 For optional inputs this request will always be true.
-In this case it is better to test the number of activations on a channel, which is equal to the number of push operations 
+In this case it is better to test the number of notifications on a channel, which is equal to the number of push operations 
 ```C++
-inputs[0].getActivations()
+inputs[0].getNotifications()
 ```
 
 By default, the number of activations of an input cannot become greater than the specified configuration value.
@@ -74,3 +74,5 @@ inputs[1].setSynchron(false);
 The number of activations can become greater than the specified configuration value in the non-synchronized mode.
 But in non-synchronized mode, push operations will be lost when the reset operation of a task is processed.
 In synchronized mode, push operations during the activation state of a task are counted when the reset operation of a task is processed and will not be lost.
+
+The default condition can be replaced by a custom Booelan expression with the setter method `setActivateCondition`. The expression should be a function returning a Boolean and expecting as parameter a constant reference to the input array. A final and activated input will overrule a false return value of this custom function.
